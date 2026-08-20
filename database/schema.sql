@@ -199,7 +199,7 @@ INSERT INTO `theme` (`theme_id`, `libelle`) VALUES
 CREATE TABLE `utilisateur` (
   `utilisateur_id` int(11) NOT NULL,
   `email` varchar(50) NOT NULL,
-  `password` varchar(50) NOT NULL,
+  `password` varchar(255) NOT NULL,
   `prenom` varchar(50) NOT NULL,
   `telephone` varchar(50) NOT NULL,
   `ville` varchar(50) NOT NULL,
